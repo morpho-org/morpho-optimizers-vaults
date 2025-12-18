@@ -1,3 +1,6 @@
+> [!WARNING]
+> The Morpho Optimizers were deprecated on 2025-12-17. As a result, **this repository is no longer maintained**.
+
 # Morpho Optimizers Vaults
 
 [![Test](https://github.com/morpho-labs/morpho-contracts/actions/workflows/ci-foundry.yml/badge.svg)](https://github.com/morpho-dao/morpho-tokenized-vaults/actions/workflows/ci-foundry.yml)
